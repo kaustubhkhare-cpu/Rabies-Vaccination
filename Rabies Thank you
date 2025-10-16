@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Rabies Vaccination Booking | Dr Morepen Home</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .thank-you-container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            animation: slideUp 0.5s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            background: #22c55e;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            animation: scaleIn 0.6s ease-out 0.3s both;
+        }
+
+        @keyframes scaleIn {
+            from {
+                transform: scale(0);
+            }
+            to {
+                transform: scale(1);
+            }
+        }
+
+        .success-icon svg {
+            width: 45px;
+            height: 45px;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 15px;
+        }
+
+        .lead-name {
+            color: #2563eb;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #6b7280;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .countdown {
+            font-size: 32px;
+            font-weight: 800;
+            color: #2563eb;
+            margin: 10px 0;
+        }
+
+        .info-cards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .info-card {
+            background: #f9fafb;
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .info-card-icon {
+            width: 40px;
+            height: 40px;
+            background: #dbeafe;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 20px;
+        }
+
+        .info-card h3 {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 4px;
+        }
+
+        .info-card p {
+            font-size: 14px;
+            color: #6b7280;
+            margin: 0;
+        }
+
+        .contact-info {
+            margin-top: 30px;
+            padding-top: 25px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .contact-info p {
+            font-size: 14px;
+            color: #6b7280;
+            margin-bottom: 10px;
+        }
+
+        .phone-number {
+            font-size: 20px;
+            font-weight: 700;
+            color: #2563eb;
+            margin: 10px 0;
+        }
+
+        .call-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #2563eb;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+
+        .call-btn:hover {
+            background: #1d4ed8;
+        }
+
+        @media (max-width: 480px) {
+            .thank-you-container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .lead-name {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="thank-you-container">
+        <div class="success-icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 13l4 4L19 7" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+
+        <h1>Thank You for Booking!</h1>
+        <p class="lead-name" id="leadName">Valued Customer</p>
+        <p>Your rabies vaccination request has been received successfully. Our team will contact you shortly to confirm your appointment.</p>
+
+        <div class="info-cards">
+            <div class="info-card">
+                <div class="info-card-icon">✅</div>
+                <div>
+                    <h3>What Happens Next?</h3>
+                    <p>Our team will confirm your appointment details via WhatsApp within minutes</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon">⏱️</div>
+                <div>
+                    <h3>Same Day Service Available</h3>
+                    <p>For urgent cases, we provide same-day vaccination service</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon">💰</div>
+                <div>
+                    <h3>Transparent Pricing</h3>
+                    <p>₹1,100 - No hidden charges, all-inclusive price</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-info">
+            <p>Prefer to call us directly?</p>
+            <div class="phone-number">📞 9570009000</div>
+            <a href="tel:9570009000" class="call-btn">
+                📞 Call Now
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Create WhatsApp message
+        const message = `Hi, I want to book a Rabies Vaccination
+
+Name: ${leadName}
+Phone: ${leadPhone}
+
+I'm interested in getting the rabies vaccination at home. Please confirm my appointment.`;
+
+        const whatsappURL = `https://wa.me/919570009000?text=${encodeURIComponent(message)}`;
+        
+        // Set WhatsApp button link
+        document.getElementById('whatsappBtn').href = whatsappURL;
+
+        // Countdown timer
+        let countdown = 3;
+        const countdownElement = document.getElementById('countdown');
+        
+        const timer = setInterval(() => {
+            countdown--;
+            countdownElement.textContent = countdown;
+            
+            if (countdown === 0) {
+                clearInterval(timer);
+                // Redirect to WhatsApp
+                window.location.href = whatsappURL;
+            }
+        }, 1000);
+
+        // Manual click on WhatsApp button
+        document.getElementById('whatsappBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            clearInterval(timer);
+            window.location.href = whatsappURL;
+        });
+
+        // Track page view for analytics (you can add your tracking code here)
+        // Example: gtag('event', 'conversion', {'send_to': 'AW-XXXXX/XXXXX'});
+        
+        // Clear session storage after a delay
+        setTimeout(() => {
+            sessionStorage.removeItem('leadName');
+            sessionStorage.removeItem('leadPhone');
+        }, 5000);
+    </script>
+
+    <!-- Google Analytics / Facebook Pixel / Other Tracking Code Goes Here -->
+    <!-- Example:
+    <script>
+        // Google Ads Conversion Tracking
+        gtag('event', 'conversion', {
+            'send_to': 'AW-CONVERSION_ID/CONVERSION_LABEL',
+            'value': 1100.0,
+            'currency': 'INR'
+        });
+
+        // Facebook Pixel
+        fbq('track', 'Lead', {
+            value: 1100.0,
+            currency: 'INR',
+            content_name: 'Rabies Vaccination'
+        });
+    </script>
+    -->
+</body>
+</html> Get lead data from sessionStorage
+        const leadName = sessionStorage.getItem('leadName') || 'Valued Customer';
+        const leadPhone = sessionStorage.getItem('leadPhone') || '';
+
+        // Display name
+        if (leadName && leadName !== 'Valued Customer') {
+            document.getElementById('leadName').textContent = leadName;
+        }
+
+        //
+
+
+
+
